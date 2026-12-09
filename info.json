@@ -1,0 +1,14 @@
+{
+  "name": "latitudinal-biomes",
+  "version": "0.0.1",
+  "title": "Latitudinal Biomes",
+  "author": "bill5125",
+  "factorio_version": "2.1",
+  "description": "North–south climate bands on Nauvis. Walk north into ice, south into desert and scorched rock. Requires Alien Biomes.",
+  "homepage": "https://github.com/AutomatedBilling/latitudinal-biomes",
+  "dependencies": [
+    "base >= 2.1",
+    "alien-biomes >= 0.8.1",
+    "(?) space-age"
+  ]
+}

@@ -1,0 +1,19 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.0.1
+Date: 08. 12. 2026
+  Major Features:
+    - North–south climate bands on Nauvis (Arctic through mercurial wasteland).
+    - Uses Alien Biomes tiles via a documented climate catalog.
+    - Startup setting for band height (chunks). Default 32; use 4 while testing.
+  Changes:
+    - Desert and mercurial bands have no worldgen lakes or trees.
+    - Arctic bands no longer place liquid water; ice/snow can fill former lake basins.
+    - Wet-to-dry lake cutoff is faded and noisy instead of a straight latitude line.
+    - Arctic liquid-water cutoff uses the same fade and noise.
+    - Temperature, moisture, aux, and trees interpolate across warped band edges so biomes mix instead of cutting on a ruler.
+    - Blend width scales with band height (no 64-tile cap) and varies along the front via a second noise field. Large-scale meander added.
+    - Trees are cleared around the crash site.
+    - Nauvis temperature, moisture, and aux follow latitude instead of Alien Biomes' random climate blobs.
+  Info:
+    - Development build. Not a Mod Portal release.
+    - Wet-zone water channels and soft wet-to-dry edges are not in this version.
