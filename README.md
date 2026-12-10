@@ -1,38 +1,40 @@
 # Latitudinal Biomes
 
-Factorio **2.1** data-stage mod. Nauvis climate changes with map **Y** (north = ice, south = desert then scorched rock). Requires [Alien Biomes](https://mods.factorio.com/mod/alien-biomes) (and Alien Biomes Graphics).
+A [Factorio](https://www.factorio.com/) 2.1 mod. Nauvis climate follows map north–south: ice toward the poles, desert and scorched rock toward the equator.
 
-Does **not** require Space Age. If Space Age is enabled later, only Nauvis is affected.
+Requires [Alien Biomes](https://mods.factorio.com/mod/alien-biomes) (and Alien Biomes Graphics). Does **not** require Space Age. If Space Age is enabled, only Nauvis is affected.
 
-Internal climate names vs Alien Biomes tiles: [BIOME_CATALOG.md](./BIOME_CATALOG.md).
+## Climate
 
-## What you should see
+Spawn is the middle of a familiar green band.
 
-Spawn is the middle of a familiar green band. Travel **north** (negative Y): wet → tundra → arctic, then ice forever. Travel **south**: verdant → desert → a double-wide scorched equator → the same sequence reversed to a second pole.
+- **North** (negative Y): wet grassland → tundra → arctic, then ice forever.
+- **South** (positive Y): verdant → desert → a double-wide scorched equator → the same sequence reversed to a southern pole.
 
-Band width is a startup setting (**Chunks per latitudinal band**). Default **32** (~1024 tiles). Use **4** to see every stripe in the new-game map preview.
+Desert and scorched bands have no worldgen lakes or trees. Arctic bands have no liquid water; ice and snow can fill the low ground.
 
-## Settings (startup — new map required)
+Band height is a startup setting. Default is 32 chunks (~1024 tiles). Smaller values make every climate visible in the new-game map preview.
+
+## Settings
+
+Startup settings apply to **new maps**. Existing chunks do not regenerate if you change them later.
 
 | Setting | Default | Notes |
 |---------|---------|--------|
 | Chunks per latitudinal band | 32 | Vertical size of each climate. |
-| Hard climate borders | on | Sharp stripes. Turn off for a little edge noise. |
+| Hard climate borders | off | When on, band edges mix over a shorter distance. |
 
 ## Dependencies
 
 - `base >= 2.1`
-- `alien-biomes >= 0.8.1` (pulls `alien-biomes-graphics`)
+- `alien-biomes >= 0.8.1` (pulls in `alien-biomes-graphics`)
 
-Tile graphics stay Earendel’s. This mod only decides **where** they appear.
+## Credits
 
-## Known issues (refinement)
+**Alien Biomes** (and Alien Biomes Graphics) is [Earendel](https://mods.factorio.com/user/Earendel)’s work. This mod does not include those tiles or claim any credit for them; it only decides **where** they appear on Nauvis.
 
-- Alien Biomes puddle decals can still stamp tiny pools on dry dirt.
-- The “wet” band is moist grassland, not landfill channels (stretch goal).
+This mod was made with extensive use of AI.
 
-## Development
+## Issues and ideas
 
-This folder is junction-linked from the `factorio_modding` repo into `%APPDATA%\Factorio\mods\`. Plan and playtest logs live in the parent folder.
-
-After worldgen changes: fully restart Factorio and start a **new** map (or use map preview). Old chunks do not regenerate.
+Check [Issues](https://github.com/AutomatedBilling/latitudinal-biomes/issues) for any known bugs, or file an issue if you have an improvement in mind!
